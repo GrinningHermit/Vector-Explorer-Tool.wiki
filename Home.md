@@ -54,6 +54,7 @@ Left of top right button is the status info toggle, turning annotations on or of
 
 
 ## 4. Event Monitor
+Mentioned attributes named as they appear in the Vector SDK API docs: https://developer.anki.com/vector/docs/api.html
 
 ### Supported States
 * robot.status.is_picked_up
