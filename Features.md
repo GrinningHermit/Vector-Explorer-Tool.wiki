@@ -1,6 +1,3 @@
-# Features
-
-
 ## 1. Animation tester
 ### List of animations 
 Clicking the play button when the mouse hovers over a list item will play the animation. Clicking the copy button will copy the animation name to clipboard.
@@ -8,47 +5,51 @@ Clicking the play button when the mouse hovers over a list item will play the an
 ### Group buttons
 Groups are based on repetitive parts of the animation name. Clicking a button will filter the animation list, clicking the button again will clear the filter.
 
+
 ## 2. Remote Control
 ### Keyboard
-W - Forward
+* W - Forward
+* A - Left
+* S - Right
+* D - Back
+* Q - Head up
+* E - Head down
+* R - Lift up
+* F - Lift down
+* ALT - Slower movement (in combination with motor key)
+* SHIFT - Faster movement (in combination with motor key)
 
-A - Left
-
-S - Right
-
-D - Back
-
-Q - Head up
-
-E - Head down
-
-R - Lift up
-
-F - Lift down
-
-ALT - Slower movement (in combination with motor key)
-
-SHIFT - Faster movement (in combination with motor key)
 
 ### Game controller
 Any [HTML compatible controller](http://html5gamepad.com/) should work. Tested with wired X360 controller.
 
-Left stick - Horizontal axis moves robot left or right
+* Left stick - Horizontal axis moves robot left or right
+* Left stick - Vertical axis moves robot forward (up) or backward (down)
+* Right stick - Horizontal axis moves lift up (left) or down (right)
+* Right stick - Vertical axis moves head up or down
+* Lower triggers (left and right) - Slower movement (in combination with stick)
+* Upper triggers (left and right) - Faster movement (in combination with stick)
 
-Left stick - Vertical axis moves robot forward (up) or backward (down)
-
-Right stick - Horizontal axis moves lift up (left) or down (right)
-
-Right stick - Vertical axis moves head up or down
-
-Lower triggers (left and right) - Slower movement (in combination with stick)
-
-Upper triggers (left and right) - Faster movement (in combination with stick)
 
 ## 3. Camera viewer
+
 ### Full screen
+Top right button in the camera view toggles between full screen and default.
 
 ### Status info
+Left of top right button is the status info toggle, turning annotations on or off (default: on). Displayed are:
+
+* Position X,Y,Z (pose)
+* Quaternion 0, 1, 2, 3
+* Angle Z (direction, degrees)
+* Accelerometer X,Y,Z
+* Gyroscope X,Y,Z
+* Head angle (degrees)
+* Lift height (mm)
+* Left wheel (mm/s)
+* Right wheel (mm/s)
+* Proximity sensor (mm)
+
 
 ## 4. Event Monitor
 
