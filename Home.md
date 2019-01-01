@@ -1,0 +1,70 @@
+# Features
+
+
+## 1. Animation tester
+### List of animations 
+Clicking the play button when the mouse hovers over a list item will play the animation. Clicking the copy button will copy the animation name to clipboard.
+
+### Group buttons
+Groups are based on repetitive parts of the animation name. Clicking a button will filter the animation list, clicking the button again will clear the filter.
+
+## 2. Remote Control
+### Keyboard
+W - Forward
+
+A - Left
+
+S - Right
+
+D - Back
+
+Q - Head up
+
+E - Head down
+
+R - Lift up
+
+F - Lift down
+
+ALT - Slower movement (in combination with motor key)
+
+SHIFT - Faster movement (in combination with motor key)
+
+### Game controller
+Tested with wired X360 controller, PS4 controller should work the same. Any [HTML compatible controller](http://html5gamepad.com/) should work.
+
+Left stick - Horizontal axis moves robot left or right
+
+Left stick - Vertical axis moves robot forward (up) or backward (down)
+
+Right stick - Horizontal axis moves lift up (left) or down (right)
+
+Right stick - Vertical axis moves head up or down
+
+Lower triggers (left and right) - Slower movement (in combination with stick)
+
+Upper triggers (left and right) - Faster movement (in combination with stick)
+
+## 3. Event Monitor
+
+### Supported States
+* robot.status.is_picked_up
+* robot.status.is_being_held
+* robot.status.is_cliff_detected
+* robot.status.is_on_charger
+* robot.status.is_charging
+* robot.status.is_button_pressed
+* robot.status.is_carrying_block
+* robot.status.is_falling
+* robot.status.is_docking_to_marker
+* robot.status.is_in_calm_power_mode
+* robot.status.is_pathing
+* robot.touch.last_sensor_reading.is_being_touched
+
+### Supported Events
+* Events.object_appeared
+* Events.object_disappeared
+* Events.object_moved
+* Events.object_stopped_moving
+* Events.object_tapped
+* Events.object_up_axis_changed
