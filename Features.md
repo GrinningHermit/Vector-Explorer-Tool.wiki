@@ -7,6 +7,8 @@ Groups are based on repetitive parts of the animation name. Clicking a button wi
 
 
 ## 2. Remote Control
+Hovering the mouse over the camera view will reveal the keyboard keys in an overlay (default view only).
+
 ### Keyboard
 * W - Forward
 * A - Left
