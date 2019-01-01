@@ -45,7 +45,12 @@ Lower triggers (left and right) - Slower movement (in combination with stick)
 
 Upper triggers (left and right) - Faster movement (in combination with stick)
 
-## 3. Event Monitor
+## 3. Camera viewer
+### Full screen
+
+### Status info
+
+## 4. Event Monitor
 
 ### Supported States
 * robot.status.is_picked_up
