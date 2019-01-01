@@ -31,7 +31,7 @@ ALT - Slower movement (in combination with motor key)
 SHIFT - Faster movement (in combination with motor key)
 
 ### Game controller
-Tested with wired X360 controller, PS4 controller should work the same. Any [HTML compatible controller](http://html5gamepad.com/) should work.
+Any [HTML compatible controller](http://html5gamepad.com/) should work. Tested with wired X360 controller.
 
 Left stick - Horizontal axis moves robot left or right
 
